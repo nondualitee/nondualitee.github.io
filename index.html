@@ -74,10 +74,9 @@
       box-sizing: border-box;
       padding: 0.4rem;
       border-radius: 50%;
-      background: linear-gradient(120deg, #050505, #0c2c68, #1769ff, #050505);
-      background-size: 250% 250%;
+      background: #FFC22E;
       box-shadow: 0 4px 12px rgba(15, 23, 42, 0.28);
-      color: #fff;
+      color: #25243A;
       font-size: 0.65rem;
       font-weight: 600;
       text-decoration: none;
@@ -86,7 +85,6 @@
       justify-content: center;
       align-items: center;
       gap: 0.15rem;
-      animation: shop-gradient-shift 5s ease infinite;
     }
 
     .shop-button svg {
@@ -100,20 +98,8 @@
     }
 
     .shop-button:hover {
-      filter: brightness(1.18);
-      color: #fff;
-    }
-
-    @keyframes shop-gradient-shift {
-      0% { background-position: 0% 50%; }
-      50% { background-position: 100% 50%; }
-      100% { background-position: 0% 50%; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .shop-button {
-        animation: none;
-      }
+      filter: brightness(1.06);
+      color: #25243A;
     }
 
     .shop-button:focus-visible,
@@ -225,7 +211,8 @@
     }
 
     .pagination a.active {
-      background: #1abc9c;
+      background: #FFC22E;
+      color: #25243A;
     }
 
     .pagination a[aria-disabled="true"] {
